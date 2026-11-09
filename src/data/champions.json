@@ -26506,17 +26506,17 @@
       }
     ],
     "ratings": {
-      "overall": 4.5,
+      "overall": 4,
       "clan_boss": 2.5,
-      "hydra": 5,
+      "hydra": 4.5,
       "chimera": 4,
-      "arena_offense": 5,
+      "arena_offense": 4.5,
       "dungeons": 4,
-      "spider": 5,
+      "spider": 4.5,
       "dragon": 4,
       "fire_knight": 4,
-      "ice_golem": 5,
-      "iron_twins": 5,
+      "ice_golem": 4.5,
+      "iron_twins": 4.5,
       "sand_devil": 2.5,
       "phantom_grove": 2.5,
       "doom_tower": 0,
@@ -54600,6 +54600,108 @@
     }
   },
   {
+    "id": "tartarus-the-oarsman",
+    "name": "Tartarus the Oarsman",
+    "slug": "tartarus-the-oarsman",
+    "faction": "Argonites",
+    "affinity": "Void",
+    "rarity": "Legendary",
+    "role": "DEF",
+    "avatar_url": "/champions/placeholder.svg",
+    "stats": {},
+    "skills": [
+      {
+        "name": "Oar Pummel",
+        "description": "Attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted if any ally or enemy is dead. Level 2: Damage +10% Level 3: Damage +10% Level 4: Buff/Debuff Chance +10% Level 5: Buff/Debuff Chance +15%"
+      },
+      {
+        "name": "Deemed Unworthy",
+        "description": "Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns and a [Taunt] buff on this Champion for 2 turns. Will ignore 25% of the target’s DEF, as well as any [Block Damage] and [Shield] buffs. Will ignore 50% of the target’s DEF instead and places an extra hit, if any ally or enemy is dead. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1 Level 5: Cooldown -1",
+        "cooldown": 5
+      },
+      {
+        "name": "Unfit To Live",
+        "description": "Attacks 1 enemy. Before attacking, places a [Keen Sight] buff on this Champion for 2 turns. Will ignore 50% of the target’s DEF, as well as any [Stone Skin] and [Unkillable] buffs. Will ignore 100% of the target’s DEF instead, if any ally or enemy is dead. This skill can target enemies under [Veil] or [Perfect Veil] buffs. Grants an Extra Turn if this attack kills an enemy. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1",
+        "cooldown": 5
+      },
+      {
+        "name": "Death hath No hold [P]",
+        "description": "[Passive Effect] This Champion cannot die until an enemy kills at least 1 ally. Occurs once per Round. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Denies 1 enemy revival attempt. If multiple enemies are revived at once, will deny 1 random enemy revival attempt. Activates an [Instant Turn] effect on this Champion and places a [Berserk] debuff on this Champion for 1 turn after denying an enemy revival attempt. This debuff cannot be removed, resisted, or blocked. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
+        "cooldown": 4
+      }
+    ],
+    "ratings": {
+      "overall": 5,
+      "clan_boss": 4,
+      "hydra": 4,
+      "chimera": 4,
+      "arena_offense": 5,
+      "dungeons": 4,
+      "spider": 2.5,
+      "dragon": 4.5,
+      "fire_knight": 4,
+      "ice_golem": 4,
+      "iron_twins": 3,
+      "sand_devil": 4,
+      "phantom_grove": 5,
+      "doom_tower": 0,
+      "faction_wars": 4.5
+    }
+  },
+  {
+    "id": "the-primogenitor",
+    "name": "The Primogenitor",
+    "slug": "the-primogenitor",
+    "faction": "Knight Revenant",
+    "affinity": "Magic",
+    "rarity": "Mythical",
+    "role": "HP",
+    "avatar_url": "/champions/placeholder.svg",
+    "stats": {},
+    "skills": [
+      {
+        "name": "Eviscerating Swing",
+        "description": "Attacks all enemies. Transfers all debuffs from this Champion to all enemies. Level 2: Damage +20% Level 3: Ignore RES +20%"
+      },
+      {
+        "name": "Twisted Creation",
+        "description": "Attacks all enemies. Places a 50% [Decrease RES] debuff and a 30% [Decrease SPD] debuff on all enemies for 2 turns. Places a 50% [Increase RES] buff and two 15% [Continuous Heal] buffs on all allies for 2 turns. Level 2: Damage +20% Level 3: Ignore RES +20%",
+        "cooldown": 3
+      },
+      {
+        "name": "Bred For War",
+        "description": "Swaps HP with an enemy. Fully heals this Champion instead, if the target is a Boss. Places a [Stone Skin] buff on all allies, except this Champion, for 1 turn. Level 2: Cooldown -1",
+        "cooldown": 5
+      },
+      {
+        "name": "Metamorph",
+        "description": "Transforms this Champion into their Alternate Form. Grants an Extra Turn.",
+        "cooldown": 4
+      },
+      {
+        "name": "Geneforged Resilience [P]",
+        "description": "This Champion is immune to having their stats decreased or destroyed by enemy skills, Blessings or Gear Sets, as well as [Provoke] debuffs and having their cooldowns increased. Whenever this Champion is hit, deals 25% of the damage received to all enemies. This damage is always normal and doesn’t count as a hit. Will also ignore 100% of the target’s DEF. This attack will not trigger counterattacks."
+      }
+    ],
+    "ratings": {
+      "overall": 4.5,
+      "clan_boss": 4,
+      "hydra": 4.5,
+      "chimera": 4.5,
+      "arena_offense": 5,
+      "dungeons": 5,
+      "spider": 4.5,
+      "dragon": 5,
+      "fire_knight": 4,
+      "ice_golem": 4.5,
+      "iron_twins": 4.5,
+      "sand_devil": 4.5,
+      "phantom_grove": 5,
+      "doom_tower": 0,
+      "faction_wars": 5
+    }
+  },
+  {
     "id": "nais-the-shadowthief",
     "name": "Nais the Shadowthief",
     "slug": "nais-the-shadowthief",
@@ -56069,7 +56171,7 @@
       "clan_boss": 4,
       "hydra": 3.5,
       "chimera": 3,
-      "arena_offense": 4.5,
+      "arena_offense": 4,
       "dungeons": 3,
       "spider": 3,
       "dragon": 5,
@@ -56225,55 +56327,6 @@
       "phantom_grove": 4.5,
       "doom_tower": 0,
       "faction_wars": 0
-    }
-  },
-  {
-    "id": "tartarus-the-oarsman",
-    "name": "Tartarus the Oarsman",
-    "slug": "tartarus-the-oarsman",
-    "faction": "Argonites",
-    "affinity": "Void",
-    "rarity": "Legendary",
-    "role": "DEF",
-    "avatar_url": "/champions/placeholder.svg",
-    "stats": {},
-    "skills": [
-      {
-        "name": "Oar Pummel",
-        "description": "Attacks 1 enemy. Has a 75% chance of placing a [Stun] debuff for 1 turn. This debuff cannot be resisted if any ally or enemy is dead. Level 2: Damage +10% Level 3: Damage +10% Level 4: Buff/Debuff Chance +10% Level 5: Buff/Debuff Chance +15%"
-      },
-      {
-        "name": "Deemed Unworthy",
-        "description": "Attacks 1 enemy. Before attacking, places a 60% [Increase DEF] buff on all allies for 2 turns and a [Taunt] buff on this Champion for 2 turns. Will ignore 25% of the target’s DEF, as well as any [Block Damage] and [Shield] buffs. Will ignore 50% of the target’s DEF instead and places an extra hit, if any ally or enemy is dead. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1 Level 5: Cooldown -1",
-        "cooldown": 5
-      },
-      {
-        "name": "Unfit To Live",
-        "description": "Attacks 1 enemy. Before attacking, places a [Keen Sight] buff on this Champion for 2 turns. Will ignore 50% of the target’s DEF, as well as any [Stone Skin] and [Unkillable] buffs. Will ignore 100% of the target’s DEF instead, if any ally or enemy is dead. This skill can target enemies under [Veil] or [Perfect Veil] buffs. Grants an Extra Turn if this attack kills an enemy. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1",
-        "cooldown": 5
-      },
-      {
-        "name": "Death hath No hold [P]",
-        "description": "[Passive Effect] This Champion cannot die until an enemy kills at least 1 ally. Occurs once per Round. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. [Active Effect] Denies 1 enemy revival attempt. If multiple enemies are revived at once, will deny 1 random enemy revival attempt. Activates an [Instant Turn] effect on this Champion and places a [Berserk] debuff on this Champion for 1 turn after denying an enemy revival attempt. This debuff cannot be removed, resisted, or blocked. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead.",
-        "cooldown": 4
-      }
-    ],
-    "ratings": {
-      "overall": 4.5,
-      "clan_boss": 4,
-      "hydra": 4,
-      "chimera": 4,
-      "arena_offense": 5,
-      "dungeons": 4,
-      "spider": 2.5,
-      "dragon": 4.5,
-      "fire_knight": 4,
-      "ice_golem": 4,
-      "iron_twins": 3,
-      "sand_devil": 4,
-      "phantom_grove": 5,
-      "doom_tower": 0,
-      "faction_wars": 4.5
     }
   },
   {
@@ -57305,54 +57358,6 @@
     }
   },
   {
-    "id": "vott-head-lopper",
-    "name": "Vott Head-Lopper",
-    "slug": "vott-head-lopper",
-    "faction": "Banner Lords",
-    "affinity": "Magic",
-    "rarity": "Legendary",
-    "role": "HP",
-    "avatar_url": "/champions/placeholder.svg",
-    "stats": {},
-    "skills": [
-      {
-        "name": "Ever-Sharp Ax",
-        "description": "Attacks all enemies. Decreases every target’s RES and DEF by 5% (stacks up to 30%). Level 2: Damage +10% Level 3: Damage +10%"
-      },
-      {
-        "name": "One Clean Out",
-        "description": "Attacks 1 enemy. Before attacking, places a [Hunter&#8217;s Gaze] and a [Deathbrand] debuff on the target for 2 turns. Will ignore 30% of the target&#8217;s DEF. Resets the cooldown of the Righteous Killing skill if the enemy is killed. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1 Level 5: Cooldown -1",
-        "cooldown": 5
-      },
-      {
-        "name": "Righteous Killing",
-        "description": "Attacks all enemies 3 times. Each hit decreases the duration of all buffs on each target by 1 turn. If there is any enemy with no buffs after this skill, grants an Extra Turn. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1 Level 5: Cooldown -1",
-        "cooldown": 6
-      },
-      {
-        "name": "Any Last Words?",
-        "description": "Activates the Ever-Sharp Ax skill every time an enemy is killed. Occurs once per turn. Increases this Champion’s C.DMG by 10% for each enemy killed. Stacks up to 100%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. At the beginning of this Champion’s turn, heals them by 5% of their MAX HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
-      }
-    ],
-    "ratings": {
-      "overall": 4,
-      "clan_boss": 3,
-      "hydra": 4.5,
-      "chimera": 3.5,
-      "arena_offense": 4.5,
-      "dungeons": 4,
-      "spider": 3.5,
-      "dragon": 4,
-      "fire_knight": 4,
-      "ice_golem": 4.5,
-      "iron_twins": 3,
-      "sand_devil": 2,
-      "phantom_grove": 3.5,
-      "doom_tower": 0,
-      "faction_wars": 4
-    }
-  },
-  {
     "id": "primus-atalact",
     "name": "Primus Atalact",
     "slug": "primus-atalact",
@@ -57873,6 +57878,54 @@
       "iron_twins": 2.5,
       "sand_devil": 2.5,
       "phantom_grove": 2.5,
+      "doom_tower": 0,
+      "faction_wars": 3.5
+    }
+  },
+  {
+    "id": "vott-head-lopper",
+    "name": "Vott Head-Lopper",
+    "slug": "vott-head-lopper",
+    "faction": "Banner Lords",
+    "affinity": "Magic",
+    "rarity": "Legendary",
+    "role": "HP",
+    "avatar_url": "/champions/placeholder.svg",
+    "stats": {},
+    "skills": [
+      {
+        "name": "Ever-Sharp Ax",
+        "description": "Attacks all enemies. Decreases every target’s RES and DEF by 5% (stacks up to 30%). Level 2: Damage +10% Level 3: Damage +10%"
+      },
+      {
+        "name": "One Clean Out",
+        "description": "Attacks 1 enemy. Before attacking, places a [Hunter&#8217;s Gaze] and a [Deathbrand] debuff on the target for 2 turns. Will ignore 30% of the target&#8217;s DEF. Resets the cooldown of the Righteous Killing skill if the enemy is killed. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1 Level 5: Cooldown -1",
+        "cooldown": 5
+      },
+      {
+        "name": "Righteous Killing",
+        "description": "Attacks all enemies 3 times. Each hit decreases the duration of all buffs on each target by 1 turn. If there is any enemy with no buffs after this skill, grants an Extra Turn. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1 Level 5: Cooldown -1",
+        "cooldown": 6
+      },
+      {
+        "name": "Any Last Words?",
+        "description": "Activates the Ever-Sharp Ax skill every time an enemy is killed. Occurs once per turn. Increases this Champion’s C.DMG by 10% for each enemy killed. Stacks up to 100%. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead. At the beginning of this Champion’s turn, heals them by 5% of their MAX HP. If there are multiple Champions on the team with this skill, only one will activate. This skill will not activate on duplicate copies of this Champion, if this particular Champion is dead."
+      }
+    ],
+    "ratings": {
+      "overall": 3.5,
+      "clan_boss": 3,
+      "hydra": 3.5,
+      "chimera": 3.5,
+      "arena_offense": 4,
+      "dungeons": 3,
+      "spider": 3.5,
+      "dragon": 3.5,
+      "fire_knight": 4,
+      "ice_golem": 4,
+      "iron_twins": 2,
+      "sand_devil": 2,
+      "phantom_grove": 2,
       "doom_tower": 0,
       "faction_wars": 3.5
     }
