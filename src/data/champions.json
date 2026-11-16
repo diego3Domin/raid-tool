@@ -56330,6 +56330,54 @@
     }
   },
   {
+    "id": "skorza-norrstalker",
+    "name": "Skorza Norrstalker",
+    "slug": "skorza-norrstalker",
+    "faction": "Lizardmen",
+    "affinity": "Spirit",
+    "rarity": "Legendary",
+    "role": "ATK",
+    "avatar_url": "/champions/placeholder.svg",
+    "stats": {},
+    "skills": [
+      {
+        "name": "Northron Killer",
+        "description": "Attacks 1 enemy. Will ignore 20% of the target’s DEF. Has a 50% chance of placing a [True Fear] debuff for 2 turns. This debuff cannot be resisted if the target has any of their MAX HP destroyed. Level 2: Damage +10% Level 3: Buff/Debuff Chance +10% Level 4: Buff/Debuff Chance +15%"
+      },
+      {
+        "name": "Great Slaughterer",
+        "description": "Attacks all enemies 2 times. Will ignore any [Shield] buffs. Each hit destroys each target’s MAX HP by 50% of the damage inflicted (stacks up to 60%). Deals 20% more damage for each enemy killed during the battle by any ally (stacks up to 100%). Doesn&#8217;t reset between Rounds. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1",
+        "cooldown": 4
+      },
+      {
+        "name": "Dragonkin Vengeance",
+        "description": "Attacks 1 enemy 2 times. Each hit will ignore 30% of the target’s DEF. If the initial target is killed by this skill, destroys 20% of each other enemy’s MAX HP (stacks up to 60%). Will destroy 15% of Bosses’ MAX HP instead (stacks up to 60%). Also places a [True Fear] debuff on all other enemies for 2 turns. If the initial target survives, places a [True Fear] debuff on them for 2 turns. This debuff cannot be resisted if the target has any of their MAX HP destroyed. Grants an Extra Turn. Level 2: Damage +10% Level 3: Damage +10% Level 4: Cooldown -1",
+        "cooldown": 5
+      },
+      {
+        "name": "Norrstalker [P]",
+        "description": "This Champion’s attacks will ignore [Strengthen], [Increase DEF], and [Block Damage] buffs on targets that have any of their MAX HP destroyed, and targets under [Fear] or [True Fear] debuffs. This Champion receives 3% less damage for every 1% of the attacker’s destroyed MAX HP (stacks up to 50% damage reduction)."
+      }
+    ],
+    "ratings": {
+      "overall": 4,
+      "clan_boss": 2.5,
+      "hydra": 2.5,
+      "chimera": 2.5,
+      "arena_offense": 4,
+      "dungeons": 3,
+      "spider": 3,
+      "dragon": 4,
+      "fire_knight": 4,
+      "ice_golem": 3,
+      "iron_twins": 2,
+      "sand_devil": 2.5,
+      "phantom_grove": 4.5,
+      "doom_tower": 0,
+      "faction_wars": 5
+    }
+  },
+  {
     "id": "ishiyama-the-immovable",
     "name": "Ishiyama The Immovable",
     "slug": "ishiyama-the-immovable",
